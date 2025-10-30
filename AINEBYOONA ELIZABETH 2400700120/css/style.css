@@ -1,0 +1,77 @@
+body{
+	background-color:beige;
+	font-family: sans-serif;
+	min-height: 100vh;
+}
+
+.header{
+    background-color: #0070e0;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px; 
+}
+
+.logo{
+	width: 150px;
+	height: 150px;
+	border-radius: 10px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+img{
+	max-width: 800px;
+ 	border-radius: 15px;
+	margin:0,auto;
+	display: block;
+	
+
+}
+.welcome{
+	padding: 60px, 40px;
+	text-align: center;
+	background: rgba(99,102,241,0.9);
+}
+.menu{
+	background: white;
+	padding: 40px;
+	border-radius: 20px;
+}
+.nav-link{
+	color: white;
+	padding: 8px 20px;
+}
+nav{
+	 background-color: #0070e0;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px; 
+}
+.container {
+  width: 90%;
+  padding: 10px;
+}
+@media screen and (min-width: 600px) {
+  .container {
+    width: 500px;
+    margin: 0 auto;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .container{
+    width: 960px;
+  }
+
+  .logo {
+    font-size: 36px;
+  }
+}
+
+
